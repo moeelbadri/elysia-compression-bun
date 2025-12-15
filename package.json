@@ -1,0 +1,50 @@
+{
+  "name": "elysia-compression-bun",
+  "version": "1.0.6",
+  "description": "Compression plugin for Elysia framework with support for Brotli, Gzip, Deflate, and Zstd",
+  "type": "module",
+  "main": "index.ts",
+  "module": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": {
+      "types": "./index.ts",
+      "import": "./index.ts",
+      "default": "./index.ts"
+    }
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "tsconfig.json"
+  ],
+  "keywords": [
+    "elysia",
+    "compression",
+    "brotli",
+    "gzip",
+    "deflate",
+    "zstd",
+    "bun",
+    "plugin",
+    "middleware"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "bun": ">=1.3.0"
+  },
+  "dependencies": {
+    "elysia": ">=1.2.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
